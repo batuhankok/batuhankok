@@ -51,7 +51,7 @@ performance, and creating great user experiences.
 
 | Project | Description |
 | --- | --- |
-| 📺 **[Genius IPTV](https://genius.pierogi.studio)** | A modern, privacy-focused IPTV player for iOS and Android. |
+| 📺 **[Genius IPTV](https://apps.apple.com/app/id6842975695)** | A modern, privacy-focused IPTV player for iOS and Android. |
 | 🫁 **[Breathe Buddy](https://apps.apple.com/app/id6756858244)** | A guided breathing app for relaxation, focus and mindfulness. |
 
 ---
