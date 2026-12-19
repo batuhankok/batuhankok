@@ -19,12 +19,13 @@
 
 I'm a software developer based in Warsaw, Poland, originally from Istanbul, Turkey.
 
-I enjoy building things from the ground up, from enterprise software to
-independent mobile apps. I'm particularly interested in software architecture,
-performance, and creating great user experiences.
+I enjoy building things from the ground up, from enterprise software and
+open-source tools to independent mobile apps. I'm particularly interested
+in software architecture, performance, and creating great user experiences.
 
 - 💼 Senior Full-Stack Software Developer at [DXC Luxoft](https://luxoft.com)
 - 🏢 Most of my professional activity happens on my [corporate GitHub account](https://github.com/conbuk-cg)
+- 🌱 Creator of [QuerySlope](https://github.com/batuhankok/queryslope), an open-source SQL performance testing library
 - 🥟 Building independent apps and digital products at [Pierogi Studio](https://pierogi.studio)
 - ✍️ Writing about software engineering on [Medium](https://batuhankok.medium.com) and [my website](https://batuhan.me)
 - 🎾 Outside of coding, I enjoy tennis, cycling and travelling
@@ -51,6 +52,7 @@ performance, and creating great user experiences.
 
 | Project | Description |
 | --- | --- |
+| 📈 **[QuerySlope](https://github.com/batuhankok/queryslope)** | An open-source library for detecting N+1 queries, analyzing SQL query growth and preventing performance regressions in Java and Spring Boot applications. |
 | 📺 **[Genius IPTV](https://apps.apple.com/app/id6842975695)** | A modern, privacy-focused IPTV player for iOS and Android. |
 | 🫁 **[Breathe Buddy](https://apps.apple.com/app/id6756858244)** | A guided breathing app for relaxation, focus and mindfulness. |
 
